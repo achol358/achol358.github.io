@@ -115,6 +115,7 @@ h1{font-size:clamp(72px,10.5vw,148px);margin:26px 0 20px}
 .filter{border:1px solid var(--line);background:none;color:var(--muted);border-radius:999px;padding:10px 22px;cursor:pointer;font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
 .filter.active{background:var(--gold);color:#000;border-color:var(--gold);font-weight:700}
 .skillgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:980px){#eduGrid{grid-template-columns:1fr !important}}
 @media(max-width:860px){.skillgrid{grid-template-columns:1fr}}
 .skill{border:1px solid var(--line-soft);border-radius:20px;padding:32px;background:var(--panel);display:flex;flex-direction:column}
 .skill:hover{border-color:var(--gold)}
@@ -163,7 +164,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
   <a class="logo" href="#top">ACHOL<b>.</b></a>
   <div class="navlinks">
     <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
-    <a href="#experience">Experience</a><a href="#contact">Contact</a>
+    <a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
   </div>
   <a class="cta" href="#contact">Let's Talk ↗</a>
 </nav>
@@ -417,20 +418,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
         <div><h3>Refactoring &amp; Design Patterns</h3><div class="org">Java</div>
         <p>Code-smell detection and refactoring exercises across 13 categories, alongside software design pattern coursework.</p></div>
       </div>
-      <div class="entry">
-        <div><div class="when mono">2023 – 2026</div><div class="kind mono">Education</div></div>
-        <div><h3>B.Sc. in Computer Science &amp; Engineering</h3><div class="org">Bangladesh University of Business and Technology (BUBT)</div>
-        <p>CGPA <b style="color:var(--cream)">3.80</b> — software engineering, design patterns, refactoring, and project management coursework.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap reveal">
+    <div class="eyebrow mono">05 / Education</div>
+    <h2>Academic<br><span class="gold">Foundation</span></h2>
+    <p class="intro">Computer science degree with a strong academic record — from a GPA 5.00 in SSC to a 3.80 CGPA in CSE.</p>
+    <div class="skillgrid" style="grid-template-columns:repeat(3,1fr);margin-top:46px" id="eduGrid">
+      <div class="skill">
+        <div class="top mono"><span>◆ 2023 – 2026</span><span>B.Sc.</span></div>
+        <h3>B.Sc. in CSE</h3>
+        <p style="color:var(--gold2);font-weight:600">Bangladesh University of Business and Technology (BUBT)</p>
+        <p style="margin-top:10px">Computer Science &amp; Engineering — software engineering, design patterns, refactoring, and project management.</p>
+        <div class="proven" style="font-family:'Bebas Neue',sans-serif;font-size:54px;color:var(--gold2);line-height:1">3.80 <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--muted)">CGPA</span></div>
       </div>
-      <div class="entry">
-        <div><div class="when mono">2019</div><div class="kind mono">Education</div></div>
-        <div><h3>Higher Secondary Certificate (HSC)</h3><div class="org">Govt. Sarda Sundari Mahila College, Faridpur</div>
-        <p>GPA <b style="color:var(--cream)">4.08</b>.</p></div>
+      <div class="skill">
+        <div class="top mono"><span>◆ 2019</span><span>HSC</span></div>
+        <h3>Higher Secondary</h3>
+        <p style="color:var(--gold2);font-weight:600">Govt. Sarda Sundari Mahila College, Faridpur</p>
+        <p style="margin-top:10px">Higher Secondary Certificate (HSC).</p>
+        <div class="proven" style="font-family:'Bebas Neue',sans-serif;font-size:54px;color:var(--gold2);line-height:1">4.08 <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--muted)">GPA</span></div>
       </div>
-      <div class="entry">
-        <div><div class="when mono">2017</div><div class="kind mono">Education</div></div>
-        <div><h3>Secondary School Certificate (SSC)</h3><div class="org">Faridpur Govt. Girls' High School</div>
-        <p>GPA <b style="color:var(--cream)">5.00</b>.</p></div>
+      <div class="skill">
+        <div class="top mono"><span>◆ 2017</span><span>SSC</span></div>
+        <h3>Secondary School</h3>
+        <p style="color:var(--gold2);font-weight:600">Faridpur Govt. Girls' High School</p>
+        <p style="margin-top:10px">Secondary School Certificate (SSC) — perfect score.</p>
+        <div class="proven" style="font-family:'Bebas Neue',sans-serif;font-size:54px;color:var(--gold2);line-height:1">5.00 <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--muted)">GPA</span></div>
       </div>
     </div>
   </div>
@@ -438,7 +455,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 
 <section id="contact">
   <div class="wrap reveal">
-    <div class="eyebrow mono">05 / Contact</div>
+    <div class="eyebrow mono">06 / Contact</div>
     <h2>Let's Ship<br><span class="gold">Quality Together</span></h2>
     <div class="contact-grid">
       <div>
