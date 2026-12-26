@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Afrin Akter Achol — SQA &amp; QA Automation Engineer</title>
+<meta name="description" content="Portfolio of Afrin Akter Achol — SQA engineer focused on manual testing, Playwright automation (UI + API), and CI. Ostad SQA Batch 20.">
+<link rel="icon" href="https://avatars.githubusercontent.com/u/285546895?v=4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#050505; --panel:#0d0c08; --panel2:#14110a; --cream:#f3ead8; --muted:#a89c86;
+  --gold:#d4a017; --gold2:#eab308; --line:rgba(212,160,23,.28); --line-soft:rgba(212,160,23,.14);
+  --shadow:0 24px 60px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.mono{font-family:"JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.14em;font-size:12px}
+.gold{background:linear-gradient(92deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1,h2,h3,.display{font-family:"Bebas Neue",sans-serif;font-weight:400;letter-spacing:.02em;line-height:.95;text-transform:uppercase}
+section{padding:110px 0 30px}
+.eyebrow{color:var(--gold);margin-bottom:18px}
+h2{font-size:clamp(52px,7vw,92px)}
+.intro{color:var(--muted);max-width:640px;margin-top:18px;font-size:17px}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.chip:hover{color:var(--gold2);border-color:var(--gold)}
+/* nav */
+nav{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:50;width:min(1180px,calc(100% - 32px));
+  display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 22px;border-radius:999px;
+  background:rgba(10,9,6,.72);backdrop-filter:blur(14px);border:1px solid var(--line-soft)}
+.logo{font-family:"Bebas Neue",sans-serif;font-size:26px;letter-spacing:.06em}
+.logo b{color:var(--gold2);font-weight:400}
+.navlinks{display:flex;gap:30px;font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.navlinks a{color:var(--muted)} .navlinks a:hover{color:var(--gold2)}
+.cta{border:1px solid var(--gold);border-radius:999px;padding:9px 20px;font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.cta:hover{background:var(--gold);color:#000}
+@media(max-width:820px){.navlinks{display:none}}
+/* hero */
+.hero{min-height:100vh;padding:170px 0 60px;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(720px 460px at 78% 22%,rgba(212,160,23,.16),transparent 65%),radial-gradient(560px 380px at 8% 80%,rgba(120,100,30,.10),transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:56px;position:relative}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr}}
+.status{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:7px 16px;color:var(--gold2)}
+.status i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 10px #4ade80}
+h1{font-size:clamp(72px,10.5vw,148px);margin:26px 0 20px}
+.specialty{color:var(--cream);font-family:"JetBrains Mono",monospace;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.specialty span{color:var(--gold)}
+.hero p.lead{color:var(--muted);max-width:600px;margin-top:22px;font-size:17px}
+.hero p.lead b{color:var(--cream)}
+.btnrow{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:36px}
+.btn{background:linear-gradient(92deg,var(--gold),var(--gold2));color:#000;border-radius:999px;padding:15px 32px;font-weight:700;font-size:15px}
+.btn:hover{filter:brightness(1.1)}
+.btn-ghost{border:1px solid var(--line);border-radius:999px;padding:14px 30px;font-weight:600}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold2)}
+.profiles{margin-top:38px;color:var(--muted)}
+.profiles a{color:var(--cream);border-bottom:1px solid var(--line);padding-bottom:2px}
+.profiles a:hover{color:var(--gold2)}
+.pillars{display:flex;flex-direction:column;gap:14px}
+.pillars .mono{color:var(--gold);margin-bottom:2px}
+.pillar{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line-soft);border-radius:18px;padding:20px 22px;display:flex;justify-content:space-between;gap:16px;align-items:center;box-shadow:var(--shadow)}
+.pillar:hover{border-color:var(--gold)}
+.pillar h3{font-size:28px}
+.pillar p{color:var(--muted);font-size:14px}
+.metric{font-family:"Bebas Neue",sans-serif;font-size:30px;color:var(--gold2);white-space:nowrap;text-align:right}
+.metric small{display:block;font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.14em;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
+.quote{margin-top:70px;border:1px solid var(--line-soft);border-radius:20px;padding:30px 36px;display:flex;justify-content:space-between;gap:30px;align-items:center;background:rgba(20,17,10,.5);position:relative}
+.quote .q{font-family:"Bebas Neue",sans-serif;font-size:clamp(30px,4vw,46px);line-height:1.05;text-transform:uppercase}
+.quote .q em{color:var(--gold2);font-style:normal}
+.quote .who{text-align:right;color:var(--muted);white-space:nowrap}
+.scrollcue{text-align:center;color:var(--muted);margin-top:34px}
+/* about */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;margin-top:44px}
+@media(max-width:960px){.about-grid{grid-template-columns:1fr}}
+.about-grid p{color:var(--muted);font-size:17px;margin-bottom:18px}
+.about-grid p b{color:var(--cream)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.stat{border:1px solid var(--line-soft);border-radius:18px;padding:24px;background:var(--panel)}
+.stat .n{font-family:"Bebas Neue",sans-serif;font-size:56px;color:var(--gold2);line-height:1}
+.stat .l{text-transform:uppercase;letter-spacing:.12em;font-size:12px;margin-top:8px}
+.stat .s{color:var(--muted);font-size:13px}
+.portrait{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow);align-self:start}
+.portrait img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover}
+.nameplate{padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.nameplate h3{font-size:34px}
+.nameplate p{color:var(--gold2)}
+/* projects */
+.stack{margin-top:50px;display:flex;flex-direction:column;gap:28px}
+.project{position:sticky;top:104px;background:linear-gradient(165deg,var(--panel2),var(--panel) 60%);border:1px solid var(--line);border-radius:24px;padding:42px;box-shadow:var(--shadow)}
+.project:hover{border-color:var(--gold2)}
+.project .top{display:flex;justify-content:space-between;color:var(--gold)}
+.project h3{font-size:clamp(44px,6vw,76px);margin:16px 0 14px}
+.project h3:hover{color:var(--gold2)}
+.project .desc{color:var(--muted);max-width:820px;font-size:17px}
+.project .chips{margin:22px 0}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-top:1px solid var(--line-soft);padding-top:24px;margin-top:6px}
+@media(max-width:700px){.metrics{grid-template-columns:1fr}.project{padding:28px}}
+.metrics .mono{color:var(--muted)}
+.metrics .v{font-weight:700;font-size:18px;margin-top:6px}
+.view{display:inline-block;margin-top:28px;color:var(--gold2);font-family:"JetBrains Mono",monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.view:hover{text-decoration:underline}
+/* marquee */
+.marquee{margin:100px 0 0;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);padding:22px 0;overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-block;animation:scroll 30s linear infinite}
+.marquee span{font-family:"Bebas Neue",sans-serif;font-size:34px;letter-spacing:.08em;color:transparent;-webkit-text-stroke:1px rgba(212,160,23,.65);margin:0 18px;text-transform:uppercase}
+.marquee i{color:var(--gold);font-style:normal}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* skills */
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin:42px 0 28px}
+.filter{border:1px solid var(--line);background:none;color:var(--muted);border-radius:999px;padding:10px 22px;cursor:pointer;font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.filter.active{background:var(--gold);color:#000;border-color:var(--gold);font-weight:700}
+.skillgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:860px){.skillgrid{grid-template-columns:1fr}}
+.skill{border:1px solid var(--line-soft);border-radius:20px;padding:32px;background:var(--panel);display:flex;flex-direction:column}
+.skill:hover{border-color:var(--gold)}
+.skill .top{display:flex;justify-content:space-between;color:var(--gold)}
+.skill h3{font-size:40px;margin:14px 0 10px}
+.skill p{color:var(--muted)}
+.skill ul{list-style:none;margin:18px 0;color:var(--muted)}
+.skill li{padding:6px 0 6px 24px;position:relative}
+.skill li::before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:11px;top:11px}
+.skill li b{color:var(--cream)}
+.skill .proven{margin-top:auto;padding-top:16px;color:var(--muted);font-size:14px}
+.skill .proven a{color:var(--gold2)}
+.skill .chips{margin-top:16px}
+.hidden{display:none}
+/* experience */
+.timeline{margin-top:50px;border-left:1px solid var(--line);padding-left:0}
+.entry{display:grid;grid-template-columns:230px 1fr;gap:36px;padding:30px 0 30px 44px;position:relative;border-bottom:1px solid var(--line-soft)}
+.entry::before{content:"";position:absolute;left:-6px;top:42px;width:11px;height:11px;border-radius:50%;background:var(--gold2);box-shadow:0 0 14px var(--gold)}
+@media(max-width:760px){.entry{grid-template-columns:1fr;gap:8px}}
+.entry .when{color:var(--gold2)}
+.entry .kind{color:var(--muted);margin-top:6px}
+.entry h3{font-size:38px}
+.entry .org{color:var(--gold2);font-weight:600;margin:4px 0 8px}
+.entry p{color:var(--muted);max-width:760px}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:44px;padding-bottom:110px}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+.biglink{display:block;margin:26px 0}
+.biglink .mono{color:var(--gold)}
+.biglink .val{font-family:"Bebas Neue",sans-serif;font-size:clamp(34px,4.5vw,54px);text-transform:uppercase;line-height:1.05}
+.biglink:hover .val{color:var(--gold2)}
+.contact-card{border:1px solid var(--line);border-radius:24px;padding:38px;background:linear-gradient(165deg,var(--panel2),var(--panel));box-shadow:var(--shadow);align-self:start}
+.contact-card h3{font-size:42px;margin-bottom:12px}
+.contact-card p{color:var(--muted);margin-bottom:26px}
+.active-dot{color:#4ade80}
+footer{border-top:1px solid var(--line-soft);padding:28px 0 36px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+#topBtn{position:fixed;right:22px;bottom:22px;width:52px;height:52px;border-radius:50%;border:1px solid var(--gold);background:rgba(10,9,6,.85);color:var(--gold2);font-size:20px;cursor:pointer;display:none;z-index:50}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#top">ACHOL<b>.</b></a>
+  <div class="navlinks">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
+    <a href="#experience">Experience</a><a href="#contact">Contact</a>
+  </div>
+  <a class="cta" href="#contact">Let's Talk ↗</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="status mono"><i></i> SQA Engineer // QA Automation</span>
+        <h1>I Break Software <span class="gold">Before Users Do</span></h1>
+        <div class="specialty">Manual Testing <span>•</span> Playwright UI + API <span>•</span> CI-Driven Quality</div>
+        <p class="lead">I'm <b>Afrin Akter Achol</b>, an SQA engineer from <b>Mirpur, Dhaka</b>, trained in
+        <b>Ostad's SQA: Manual &amp; Automation Testing (Batch 20)</b>. I take a product from exploration and
+        test planning all the way to automated UI + API suites running green in CI.</p>
+        <p class="lead">Recent work: a full AI-driven QA project on Toolshop — SRS, diagrams, 30 manual test cases,
+        bug reports, traceability, and <b>36 automated tests</b> — plus data-driven Playwright suites in
+        TypeScript and Python.</p>
+        <div class="btnrow">
+          <a class="btn" href="#projects">View Projects ↓</a>
+          <a class="btn-ghost" href="https://github.com/achol358" target="_blank" rel="noopener">GitHub Profile ↗</a>
+        </div>
+        <div class="profiles mono">Profiles // <a href="https://github.com/achol358" target="_blank" rel="noopener">GitHub</a>
+          &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/1UPfMEj2slXkYU_-X_uj-dQvVbesrLX-C/view?usp=sharing" target="_blank" rel="noopener">Demo Video</a></div>
+      </div>
+      <div class="pillars">
+        <div class="mono">QA Pillars //</div>
+        <div class="pillar"><div><div class="mono">01 // Automation</div><h3>Playwright UI + API</h3><p>TypeScript, Page Object Model, data-driven tests</p></div><div class="metric">36/36<small>tests passing</small></div></div>
+        <div class="pillar"><div><div class="mono">02 // Manual QA</div><h3>Test Design &amp; Cases</h3><p>Test plans, acceptance criteria, negative cases</p></div><div class="metric">30<small>manual cases</small></div></div>
+        <div class="pillar"><div><div class="mono">03 // Traceability</div><h3>Requirements → Tests</h3><p>SRS, diagrams, matrix, bug reports</p></div><div class="metric">100%<small>P1 coverage</small></div></div>
+        <div class="pillar"><div><div class="mono">04 // CI</div><h3>GitHub Actions</h3><p>Automated runs + HTML report artifacts</p></div><div class="metric">GREEN<small>CI pipeline</small></div></div>
+        <div class="chips">
+          <span class="chip">Playwright</span><span class="chip">TypeScript</span><span class="chip">Python</span>
+          <span class="chip">Pytest</span><span class="chip">Postman</span><span class="chip">Newman</span>
+          <span class="chip">GitHub Actions</span><span class="chip">Java</span>
+        </div>
+      </div>
+    </div>
+    <div class="quote">
+      <div class="q">“Quality is not tested in —<br>it is <em>built in, then proven.</em>”</div>
+      <div class="who mono">Afrin Akter Achol<br>SQA // QA Automation</div>
+    </div>
+    <div class="scrollcue mono">Scroll to explore ↓</div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap reveal">
+    <div class="eyebrow mono">01 / About Me</div>
+    <h2>Tester by Craft,<br><span class="gold">Engineer by Habit</span></h2>
+    <div class="about-grid">
+      <div>
+        <p>I work across the full QA lifecycle: <b>exploration, SRS and diagrams, QA strategy, estimation,
+        test planning, manual test cases, bug reporting, and traceability</b> — then I automate what matters
+        with <b>Playwright</b> and keep it honest with <b>CI on every push</b>.</p>
+        <p>My recent projects cover both sides of automation: <b>UI + API testing in TypeScript</b>
+        (Toolshop, SauceDemo) and <b>Python + Pytest with Postman/Newman</b> for API collections.
+        I care about reliable locators, web-first assertions, and tests that assert behaviour —
+        not brittle details that break on shared demo data.</p>
+        <div class="stats">
+          <div class="stat"><div class="n">36/36</div><div class="l">Automated Tests</div><div class="s">Toolshop UI + API, locally green</div></div>
+          <div class="stat"><div class="n">30</div><div class="l">Manual Test Cases</div><div class="s">Including 10 negative cases</div></div>
+          <div class="stat"><div class="n">6/6</div><div class="l">SauceDemo Suite</div><div class="s">Data-driven login tests, POM</div></div>
+          <div class="stat"><div class="n">4</div><div class="l">Bug Reports</div><div class="s">Documented with evidence &amp; impact</div></div>
+        </div>
+      </div>
+      <div class="portrait">
+        <img src="https://avatars.githubusercontent.com/u/285546895?v=4" alt="Afrin Akter Achol">
+        <div class="nameplate">
+          <div><h3>Afrin Akter Achol</h3><p class="mono">SQA // QA Automation</p></div>
+          <div class="mono" style="color:var(--muted)">Mirpur, Dhaka</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow mono">02 / Featured Projects</div>
+      <h2>Recent Work,<br><span class="gold">Proven by Tests</span></h2>
+      <p class="intro">Hands-on QA projects from my GitHub — full documentation, automation suites, and CI, not just screenshots.</p>
+    </div>
+    <div class="stack">
+      <article class="project">
+        <div class="top mono"><span>01 //</span><span>Full QA Project · Ostad Module 18</span></div>
+        <h3>AI-Driven QA Project — Toolshop</h3>
+        <p class="desc">A complete end-to-end QA project on the Practice Software Testing (Toolshop) app, built with
+        GitHub Copilot Chat and reviewed against the live application: exploration, SRS with 14 functional + 5
+        non-functional requirements, 6 diagrams, QA strategy, estimation, test plan, acceptance criteria,
+        30 manual test cases, execution report, 4 bug reports, and a traceability matrix — backed by
+        17 UI + 19 API Playwright tests and a green GitHub Actions pipeline.</p>
+        <div class="chips"><span class="chip">Playwright</span><span class="chip">TypeScript</span><span class="chip">API Testing</span><span class="chip">POM</span><span class="chip">GitHub Actions</span><span class="chip">Traceability</span></div>
+        <div class="metrics">
+          <div><div class="mono">Test Result</div><div class="v">36/36 passing locally</div></div>
+          <div><div class="mono">Coverage</div><div class="v">100% of P1 requirements traced</div></div>
+          <div><div class="mono">CI</div><div class="v">Green — 32 run, 4 CI-only skipped</div></div>
+        </div>
+        <a class="view" href="https://github.com/achol358/ai-qa-project-toolshop-achol" target="_blank" rel="noopener">View on GitHub ↗</a>
+        &nbsp;&nbsp;<a class="view" href="https://drive.google.com/file/d/1UPfMEj2slXkYU_-X_uj-dQvVbesrLX-C/view?usp=sharing" target="_blank" rel="noopener">Watch Demo (5:12) ↗</a>
+      </article>
+
+      <article class="project">
+        <div class="top mono"><span>02 //</span><span>UI Automation · Ostad Module 17</span></div>
+        <h3>SauceDemo Playwright Suite</h3>
+        <p class="desc">Data-driven login tests for SauceDemo built with Playwright (TypeScript) following the
+        Page Object Model. Every test case lives in a separate JSON file — adding a case adds a test with no
+        code change. Reliable <em>data-test</em> locators and web-first assertions throughout, with screenshots
+        and HTML reports on failure.</p>
+        <div class="chips"><span class="chip">Playwright</span><span class="chip">TypeScript</span><span class="chip">POM</span><span class="chip">JSON Data-Driven</span></div>
+        <div class="metrics">
+          <div><div class="mono">Test Result</div><div class="v">6/6 passing</div></div>
+          <div><div class="mono">Scenarios</div><div class="v">Valid, locked-out, empty &amp; wrong credentials</div></div>
+          <div><div class="mono">Design</div><div class="v">POM + external JSON test data</div></div>
+        </div>
+        <a class="view" href="https://github.com/achol358/module17-saucedemo-playwright" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </article>
+
+      <article class="project">
+        <div class="top mono"><span>03 //</span><span>UI + API Assessment</span></div>
+        <h3>Automation Testing Assessment</h3>
+        <p class="desc">UI and API automation testing assessment using Python, Playwright, and Pytest for the
+        browser/API flows, with Postman collections executed from the command line via Newman — covering both
+        code-based and collection-based API testing approaches.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Playwright</span><span class="chip">Pytest</span><span class="chip">Postman</span><span class="chip">Newman</span></div>
+        <div class="metrics">
+          <div><div class="mono">Scope</div><div class="v">UI + API automation</div></div>
+          <div><div class="mono">Stack</div><div class="v">Python · Pytest · Newman</div></div>
+          <div><div class="mono">Approach</div><div class="v">Code + collection based</div></div>
+        </div>
+        <a class="view" href="https://github.com/achol358/automation-testing-assessment" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </article>
+
+      <article class="project">
+        <div class="top mono"><span>04 //</span><span>Code Quality · Java</span></div>
+        <h3>Refactoring &amp; Code Smells</h3>
+        <p class="desc">A Java exercise in detecting code smells and refactoring them away — long methods,
+        duplicated code, magic numbers, feature envy, dead code, lazy classes, long parameter lists and more —
+        with solutions included. The clean-code eye behind maintainable test automation.</p>
+        <div class="chips"><span class="chip">Java</span><span class="chip">Refactoring</span><span class="chip">Code Smells</span><span class="chip">Clean Code</span></div>
+        <div class="metrics">
+          <div><div class="mono">Smells Covered</div><div class="v">13 categories</div></div>
+          <div><div class="mono">Language</div><div class="v">Java</div></div>
+          <div><div class="mono">Includes</div><div class="v">Exercises + solutions</div></div>
+        </div>
+        <a class="view" href="https://github.com/achol358/Refactoring" target="_blank" rel="noopener">View on GitHub ↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="marqueeTrack"></div></div>
+
+<section id="skills">
+  <div class="wrap reveal">
+    <div class="eyebrow mono">03 / Skills</div>
+    <h2>What I Bring<br><span class="gold">To The Team</span></h2>
+    <div class="filters">
+      <button class="filter active" data-f="all">All</button>
+      <button class="filter" data-f="automation">Automation</button>
+      <button class="filter" data-f="api">API Testing</button>
+      <button class="filter" data-f="manual">Manual QA</button>
+      <button class="filter" data-f="tools">Tools &amp; CI</button>
+    </div>
+    <div class="skillgrid">
+      <div class="skill" data-cat="automation">
+        <div class="top mono"><span>◆ Automation</span><span>36/36</span></div>
+        <h3>Playwright UI Automation</h3>
+        <p>Maintainable browser suites that survive UI change and shared, mutable demo data.</p>
+        <ul>
+          <li><b>Page Object Model</b> — selectors and actions in one place</li>
+          <li><b>Data-driven tests</b> — JSON rows become tests automatically</li>
+          <li><b>Web-first assertions</b> — stable locators, no brittle XPath</li>
+        </ul>
+        <div class="proven">Proven by: <a href="https://github.com/achol358/ai-qa-project-toolshop-achol" target="_blank" rel="noopener">Toolshop QA Project ↗</a></div>
+        <div class="chips"><span class="chip">Playwright</span><span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">Pytest</span></div>
+      </div>
+      <div class="skill" data-cat="api">
+        <div class="top mono"><span>◆ API Testing</span><span>19 tests</span></div>
+        <h3>API &amp; Contract Testing</h3>
+        <p>Status, schema, negative and auth flows — tested in code and in collections.</p>
+        <ul>
+          <li><b>Auth flows</b> — fresh-user registration, JWT handling</li>
+          <li><b>Negative testing</b> — invalid inputs, error contracts</li>
+          <li><b>Postman + Newman</b> — collections run from the CLI</li>
+        </ul>
+        <div class="proven">Proven by: <a href="https://github.com/achol358/automation-testing-assessment" target="_blank" rel="noopener">Automation Testing Assessment ↗</a></div>
+        <div class="chips"><span class="chip">REST API</span><span class="chip">Postman</span><span class="chip">Newman</span><span class="chip">Swagger</span></div>
+      </div>
+      <div class="skill" data-cat="manual">
+        <div class="top mono"><span>◆ Manual QA</span><span>30 cases</span></div>
+        <h3>Test Planning &amp; Design</h3>
+        <p>The thinking before the tooling: what to test, why, and how we know it's covered.</p>
+        <ul>
+          <li><b>SRS &amp; diagrams</b> — use case, activity, ERD, sequence, state</li>
+          <li><b>Test plan &amp; estimation</b> — strategy, scope, acceptance criteria</li>
+          <li><b>Bug reports &amp; traceability</b> — evidence, impact, P1 coverage</li>
+        </ul>
+        <div class="proven">Proven by: <a href="https://github.com/achol358/ai-qa-project-toolshop-achol/tree/main/docs" target="_blank" rel="noopener">Toolshop docs/ ↗</a></div>
+        <div class="chips"><span class="chip">Test Cases</span><span class="chip">Bug Reports</span><span class="chip">Traceability</span><span class="chip">SRS</span></div>
+      </div>
+      <div class="skill" data-cat="tools">
+        <div class="top mono"><span>◆ Tools &amp; CI</span><span>Green</span></div>
+        <h3>CI &amp; Quality Tooling</h3>
+        <p>Tests that run themselves — on every push, with reports anyone can read.</p>
+        <ul>
+          <li><b>GitHub Actions</b> — UI + API suite on push and PR</li>
+          <li><b>HTML reports &amp; traces</b> — screenshots on failure, artifacts</li>
+          <li><b>Git &amp; GitHub</b> — clean repos, docs, demo videos</li>
+        </ul>
+        <div class="proven">Proven by: <a href="https://github.com/achol358/ai-qa-project-toolshop-achol/actions" target="_blank" rel="noopener">Toolshop CI runs ↗</a></div>
+        <div class="chips"><span class="chip">GitHub Actions</span><span class="chip">Git</span><span class="chip">HTML Reports</span><span class="chip">Java</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap reveal">
+    <div class="eyebrow mono">04 / Experience</div>
+    <h2>The Journey<br><span class="gold">So Far</span></h2>
+    <div class="timeline">
+      <div class="entry">
+        <div><div class="when mono">Dec 2026</div><div class="kind mono">Project</div></div>
+        <div><h3>Full AI-Driven QA Project — Toolshop</h3><div class="org">Ostad SQA · Module 18 / Project Week 2</div>
+        <p>Complete QA lifecycle on a live e-commerce demo: SRS, 6 diagrams, strategy, estimation, test plan,
+        30 manual cases, 4 bug reports, traceability, 36 Playwright UI + API tests, green CI, and a 5-minute demo video.</p></div>
+      </div>
+      <div class="entry">
+        <div><div class="when mono">Dec 2026</div><div class="kind mono">Project</div></div>
+        <div><h3>SauceDemo Playwright Automation</h3><div class="org">Ostad SQA · Module 17</div>
+        <p>Data-driven login suite in TypeScript with Page Object Model and external JSON test data — 6/6 tests
+        passing across valid, locked-out, and invalid credential scenarios.</p></div>
+      </div>
+      <div class="entry">
+        <div><div class="when mono">2026</div><div class="kind mono">Training</div></div>
+        <div><h3>SQA: Manual &amp; Automation Testing</h3><div class="org">Ostad · Batch 20</div>
+        <p>Structured SQA training from manual testing fundamentals through automation — Modules 11, 12, 14, 15
+        and 16 assignments approved, finishing with two hands-on automation projects (Modules 17–18).</p></div>
+      </div>
+      <div class="entry">
+        <div><div class="when mono">Oct 2026</div><div class="kind mono">Assessment</div></div>
+        <div><h3>UI &amp; API Automation Assessment</h3><div class="org">Python · Playwright · Pytest · Postman · Newman</div>
+        <p>Assessment covering browser and API automation in Python, plus Postman collections executed via Newman.</p></div>
+      </div>
+      <div class="entry">
+        <div><div class="when mono">Jul 2026</div><div class="kind mono">Coursework</div></div>
+        <div><h3>Refactoring &amp; Design Patterns</h3><div class="org">Java</div>
+        <p>Code-smell detection and refactoring exercises across 13 categories, alongside software design pattern coursework.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap reveal">
+    <div class="eyebrow mono">05 / Contact</div>
+    <h2>Let's Ship<br><span class="gold">Quality Together</span></h2>
+    <div class="contact-grid">
+      <div>
+        <p class="intro" style="margin-top:0">Interested in my QA work, or have a product that needs testing before your users find the bugs? Reach me on GitHub.</p>
+        <a class="biglink" href="https://github.com/achol358" target="_blank" rel="noopener">
+          <span class="mono">// GitHub</span><div class="val">github.com/achol358 ↗</div></a>
+        <a class="biglink" href="https://drive.google.com/file/d/1UPfMEj2slXkYU_-X_uj-dQvVbesrLX-C/view?usp=sharing" target="_blank" rel="noopener">
+          <span class="mono">// Demo Video</span><div class="val">Toolshop QA Walkthrough ↗</div></a>
+        <div class="biglink"><span class="mono">// Location</span><div class="val">Mirpur, Dhaka</div></div>
+      </div>
+      <div class="contact-card">
+        <div class="mono" style="color:var(--gold)">Status // <span class="active-dot">● Active</span></div>
+        <h3>Open to SQA Opportunities</h3>
+        <p>Manual testing, Playwright automation (UI + API), and CI-driven quality — explore the projects,
+        read the test documentation, and check the green pipelines.</p>
+        <a class="btn" href="https://github.com/achol358" target="_blank" rel="noopener" style="display:inline-block">Visit My GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap mono">
+    <span>Afrin Akter Achol // SQA &amp; QA Automation</span>
+    <span>© 2026 · Built with Playwright-tested pride ◆</span>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="Back to top">↑</button>
+<script>
+const words=["Playwright","Manual Testing","API Testing","TypeScript","Python","Pytest","Postman","Newman","GitHub Actions","Traceability","Bug Reports","POM"];
+const half=words.map(w=>`<span>${w}</span><i>◆</i>`).join("");
+document.getElementById("marqueeTrack").innerHTML=half+half;
+document.querySelectorAll(".filter").forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
+    btn.classList.add("active");
+    const f=btn.dataset.f;
+    document.querySelectorAll(".skill").forEach(card=>{
+      card.classList.toggle("hidden", f!=="all" && card.dataset.cat!==f);
+    });
+  });
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+const topBtn=document.getElementById("topBtn");
+addEventListener("scroll",()=>{topBtn.style.display=scrollY>600?"block":"none"});
+topBtn.onclick=()=>scrollTo({top:0,behavior:"smooth"});
+</script>
+</body>
+</html>
